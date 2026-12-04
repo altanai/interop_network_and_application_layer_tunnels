@@ -3,9 +3,9 @@
 
 
 Transport and Services Working Group (tsvwg)                    A. Bisht
-Internet-Draft                                              Cisco Meraki
-Intended status: Informational                           4 February 2026
-Expires: 8 August 2026
+Internet-Draft                                             Cisco Systems
+Intended status: Informational                           4 December 2026
+Expires: 7 June 2027
 
 
                       Cross-layer tunnel signaling
@@ -55,7 +55,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 8 August 2026.
+   This Internet-Draft will expire on 7 June 2027.
 
 Copyright Notice
 
@@ -582,5 +582,5 @@ Acknowledgments
 Author's Address
 
    Altanai Bisht
-   Cisco Meraki
+   Cisco Systems
    Email: albisht@cisco.com
